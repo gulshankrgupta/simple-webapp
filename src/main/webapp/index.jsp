@@ -2,20 +2,17 @@
 
 <div class="login-container">
 
-    <h1>🚀 Employee Management System</h1>
-
-    <p class="subtitle">
-        Jenkins CI/CD Pipeline Demo
-    </p>
+    <h1>Employee Management System</h1>
+    <p class="subtitle">Welcome Back! Please login to continue.</p>
 
     <form action="home" method="post">
 
         <div class="form-group">
-            <label for="username">Employee ID</label>
+            <label for="username">Username</label>
             <input type="text"
                    id="username"
                    name="username"
-                   placeholder="Enter Employee ID"
+                   placeholder="Enter your username"
                    required>
         </div>
 
@@ -24,18 +21,14 @@
             <input type="password"
                    id="password"
                    name="password"
-                   placeholder="Enter Password"
+                   placeholder="Enter your password"
                    required>
         </div>
 
         <button type="submit" class="login-btn">
-            Login
+            Sign In
         </button>
 
     </form>
-
-    <div class="footer">
-        <p>Version 2.0 - GitHub Auto Deployment Test</p>
-    </div>
 
 </div>
